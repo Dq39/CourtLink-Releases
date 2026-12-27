@@ -1,0 +1,13 @@
+{
+  "application": "CourtLink",
+  "version": "0.2.3",
+  "engine": "0.0.40",
+  "baseline": "0.2.2-r5",
+  "platform": "win-x64",
+  "protocol": "CL23",
+  "stage": "internal-candidate",
+  "distribution": "hold",
+  "externalTestApproved": false,
+  "publicUpdate": false,
+  "assets": []
+}
