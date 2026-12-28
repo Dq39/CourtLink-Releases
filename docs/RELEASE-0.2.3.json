@@ -9,5 +9,8 @@
   "distribution": "hold",
   "externalTestApproved": false,
   "publicUpdate": false,
-  "assets": []
+  "assets": [],
+  "revision": "R1",
+  "windowsFileVersion": "0.2.3.1",
+  "validation": "receiver-comparison-pending"
 }
