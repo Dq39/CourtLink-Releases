@@ -1,30 +1,26 @@
-# CourtLink 0.2.3 R2 | Private playtest preparation
+# CourtLink 0.2.3 R3 | Paired sessions and stall recovery
 
-**Distribution is on hold.** This is the release record for an internal Windows x64 candidate. There is no approved guest download, public installer, or update manifest for 0.2.3.
+**Internal development only.** Distribution remains on hold. There is no approved guest download, public installer or automatic update for this candidate.
 
 | Component | Candidate |
 |---|---|
-| CourtLink application | 0.2.3 R2 |
-| Engine | 0.0.40 R2 |
-| Base | 0.2.3 R1 |
-| Session protocol | CL23, one host and one trusted guest |
-| Approval | Internal tests pending |
+| Windows x64 application | 0.2.3 R3 |
+| Engine | 0.0.41 R3 |
+| Previous candidate | 0.2.3 R2 |
+| Short-run comparison | 0.2.3 R1 |
+| Guided session | CL23 R3, one host and one guest |
+| Approval | Windows, hardware and private network checks pending |
 
-## What changed in R2
+## Changes under test
 
-Two one-minute scripted trials of the previous candidate completed with all 3,600 frames submitted in each. R2 uses the same single-device Renderer 37 for the local drill, five-minute endurance test and private guest. Renderer 34 remains a comparison option. A clean short trial cannot establish performance across a network.
+- The host and guest compare engine builds and keep track of the same two open applications between phases. Each connection still needs a fresh private invitation.
+- A connection check sends a timed stream and small packets together. The report separates missing outbound probes, missing replies and late replies.
+- Renderer 37 keeps its existing deadlines. The engine can prepare a spare picture after a stall and skip conversion when a decoded picture is already too old. Missed frames still count.
+- Paired local reports put missing pictures, host delays, display submission times and optional game-event markers on a shared timeline.
+- Guided local tests retain evidence after a failed run. A diagnostic run cannot override a failed safety check. Each private participant exports one session report containing prior attempts.
 
-The application now checks for mixed app and engine files. Test reports include both short-run references and signed audio timing by minute. The guided local checklist groups evidence for review and excludes comparison runs. The original strict video, audio, input and operator checks remain in force.
+## What remains
 
-## What this candidate adds
+Local simulations do not establish internet performance. The team must still verify the Windows build, repeat the hardware tests, review both sides of an internal session across separate networks and confirm safe control release and reconnection. There is no public matchmaking or hosted relay.
 
-- Guided Host and Join screens, audio and controller checks, display selection, and separate testing phases.
-- An authenticated connection screen, one-use invites, and an optional operator-run relay for a private route between networks.
-- A 15-minute offline gameplay profile, local release and re-arm controls, audio clock recovery, and a separate GPU timing experiment in the lab.
-- One diagnostic ZIP per endpoint with prior attempts and a plain-language starting point for review.
-
-## Verification before distribution
-
-The portable test suite exercises transport, timing, simulated loss, audio recovery, input safety and report processing. Windows compilation, real hardware checks, repeated local trials, and matched internal reports from two networks are separate requirements. A human reviewer must confirm observed game behavior and recovery before approving a private trial.
-
-A private test clearance does not authorize a public release. The release channel stays unchanged. Do not upload invites, private reports, game recordings, keys, or development source to this repository.
+Private testing requires the matching host and guest from one verified build. Earlier versions cannot join the guided R3 session. Do not post invitations, keys, personal logs or development files here.

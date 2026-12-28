@@ -1,18 +1,20 @@
 {
   "application": "CourtLink",
   "version": "0.2.3",
-  "engine": "0.0.40",
+  "engine": "0.0.41",
   "baseline": "0.2.3-r1",
   "platform": "win-x64",
   "protocol": "CL23",
-  "stage": "internal-candidate",
+  "stage": "internal-development",
   "distribution": "hold",
   "externalTestApproved": false,
   "publicUpdate": false,
   "assets": [],
-  "revision": "R2",
-  "windowsFileVersion": "0.2.3.2",
-  "validation": "windows-hardware-and-private-qa-pending",
+  "revision": "R3",
+  "windowsFileVersion": "0.2.3.3",
+  "validation": "windows-build-hardware-and-private-qa-pending",
   "liveRenderer": 37,
-  "comparisonRenderer": 34
+  "comparisonRenderer": 34,
+  "guidedRevision": 23300,
+  "previousCandidate": "0.2.3-r2"
 }
