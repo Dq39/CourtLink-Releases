@@ -2,7 +2,7 @@
   "application": "CourtLink",
   "version": "0.2.3",
   "engine": "0.0.40",
-  "baseline": "0.2.2-r5",
+  "baseline": "0.2.3-r1",
   "platform": "win-x64",
   "protocol": "CL23",
   "stage": "internal-candidate",
@@ -10,7 +10,9 @@
   "externalTestApproved": false,
   "publicUpdate": false,
   "assets": [],
-  "revision": "R1",
-  "windowsFileVersion": "0.2.3.1",
-  "validation": "receiver-comparison-pending"
+  "revision": "R2",
+  "windowsFileVersion": "0.2.3.2",
+  "validation": "windows-hardware-and-private-qa-pending",
+  "liveRenderer": 37,
+  "comparisonRenderer": 34
 }

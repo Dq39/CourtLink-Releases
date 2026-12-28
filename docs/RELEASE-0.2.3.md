@@ -1,20 +1,20 @@
-# CourtLink 0.2.3 R1 | Private playtest preparation
+# CourtLink 0.2.3 R2 | Private playtest preparation
 
 **Distribution is on hold.** This is the release record for an internal Windows x64 candidate. There is no approved guest download, public installer, or update manifest for 0.2.3.
 
 | Component | Candidate |
 |---|---|
-| CourtLink application | 0.2.3 R1 |
-| Engine | 0.0.40 R1 |
-| Base | 0.2.2 R5 |
+| CourtLink application | 0.2.3 R2 |
+| Engine | 0.0.40 R2 |
+| Base | 0.2.3 R1 |
 | Session protocol | CL23, one host and one trusted guest |
 | Approval | Internal tests pending |
 
-## What changed in R1
+## What changed in R2
 
-Two internal trials showed uneven playback after decode. R1 adds a separate single-device receiver comparison under the same scripted seat workload. It also separates capture and viewer freshness in the event log, explains a safety stop in the host window and preserves results when reopening a verified build. The reference test, release thresholds and manual approval requirement remain in place.
+Two one-minute scripted trials of the previous candidate completed with all 3,600 frames submitted in each. R2 uses the same single-device Renderer 37 for the local drill, five-minute endurance test and private guest. Renderer 34 remains a comparison option. A clean short trial cannot establish performance across a network.
 
-Windows playback and repeatability checks are pending. No performance improvement has been certified.
+The application now checks for mixed app and engine files. Test reports include both short-run references and signed audio timing by minute. The guided local checklist groups evidence for review and excludes comparison runs. The original strict video, audio, input and operator checks remain in force.
 
 ## What this candidate adds
 
