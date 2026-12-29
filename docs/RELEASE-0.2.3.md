@@ -11,9 +11,11 @@
 | Guided session | CL23 R3, one host and one guest |
 | Approval | Windows, hardware and private network checks pending |
 
-## Receiver isolation study
+## Receiver comparison under game load
 
-The internal lab compares the same synthetic video on Renderer 37 with two instrumentation settings and on experimental Renderer 38 with separate graphics devices. The study records decoder and presentation timing, late frames, resource use and operator marks. It grants no certification credit. Windows performance of the new path is unverified.
+An initial Windows comparison with synthetic video completed without missing software submissions on either configuration of Renderer 37 or experimental Renderer 38. That result covers a single receiver-only test with the game closed. The previously observed team-selection stalls remain unresolved.
+
+The current internal study repeats the fixed feed while NBA 2K27 runs, then measures live window capture, hardware encoding, encrypted local video transport and presentation. It records game focus and separates late arrivals from post-decode misses. This study has no controller output, audio or certification credit. The new Windows build and its results are pending. Renderer 37 remains the live reference.
 
 CPU vs CPU observation has a separate test entry for recording transitions. Active physical controller endurance and private two-PC checks remain mandatory. Interrupted local sessions can retain partial timing records for investigation.
 
