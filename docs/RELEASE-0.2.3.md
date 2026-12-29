@@ -19,6 +19,14 @@
 - Paired local reports put missing pictures, host delays, display submission times and optional game-event markers on a shared timeline.
 - Guided local tests retain evidence after a failed run. A diagnostic run cannot override a failed safety check. Each private participant exports one session report containing prior attempts.
 
+- The local guide now checks binary identity and settings separately from the ZIP creation date. It tracks consecutive attempts and verifies saved reports before advancing.
+- The receiver report connects slow presentation calls to nearby expired frames. A timing overlap alone cannot establish the underlying cause.
+- The internal developer kit has one entry point. Guest packaging and preflight checks remain part of the same Windows build.
+
+## Performance policy
+
+Strict 60 FPS remains the reference for offline NBA 2K27 through Modium. Higher rates are lab targets only. They require separate measurement of the game, hardware and network path.
+
 ## What remains
 
 Local simulations do not establish internet performance. The team must still verify the Windows build, repeat the hardware tests, review both sides of an internal session across separate networks and confirm safe control release and reconnection. There is no public matchmaking or hosted relay.

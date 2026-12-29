@@ -14,6 +14,8 @@
   "windowsFileVersion": "0.2.3.3",
   "validation": "windows-build-hardware-and-private-qa-pending",
   "liveRenderer": 37,
+  "baselineFps": 60,
+  "higherRates": "lab-only",
   "comparisonRenderer": 34,
   "guidedRevision": 23300,
   "previousCandidate": "0.2.3-r2"
