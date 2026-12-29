@@ -12,11 +12,13 @@
   "assets": [],
   "revision": "R3",
   "windowsFileVersion": "0.2.3.3",
-  "validation": "windows-build-hardware-and-private-qa-pending",
+  "validation": "receiver-comparison-windows-build-and-hardware-pending",
   "liveRenderer": 37,
   "baselineFps": 60,
   "higherRates": "lab-only",
   "comparisonRenderer": 34,
   "guidedRevision": 23300,
-  "previousCandidate": "0.2.3-r2"
+  "previousCandidate": "0.2.3-r2",
+  "track": "receiver-isolation",
+  "labRenderer": 38
 }

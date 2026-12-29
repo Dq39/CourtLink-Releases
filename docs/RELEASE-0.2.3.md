@@ -11,6 +11,12 @@
 | Guided session | CL23 R3, one host and one guest |
 | Approval | Windows, hardware and private network checks pending |
 
+## Receiver isolation study
+
+The internal lab compares the same synthetic video on Renderer 37 with two instrumentation settings and on experimental Renderer 38 with separate graphics devices. The study records decoder and presentation timing, late frames, resource use and operator marks. It grants no certification credit. Windows performance of the new path is unverified.
+
+CPU vs CPU observation has a separate test entry for recording transitions. Active physical controller endurance and private two-PC checks remain mandatory. Interrupted local sessions can retain partial timing records for investigation.
+
 ## Changes under test
 
 - The host and guest compare engine builds and keep track of the same two open applications between phases. Each connection still needs a fresh private invitation.
@@ -29,6 +35,6 @@ Strict 60 FPS remains the reference for offline NBA 2K27 through Modium. Higher 
 
 ## What remains
 
-Local simulations do not establish internet performance. The team must still verify the Windows build, repeat the hardware tests, review both sides of an internal session across separate networks and confirm safe control release and reconnection. There is no public matchmaking or hosted relay.
+Local simulations do not establish internet performance. The team must still verify this Windows build, validate receiver stability, review both sides of an internal session across separate networks and confirm safe control release and reconnection. There is no public matchmaking or hosted relay.
 
 Private testing requires the matching host and guest from one verified build. Earlier versions cannot join the guided R3 session. Do not post invitations, keys, personal logs or development files here.
