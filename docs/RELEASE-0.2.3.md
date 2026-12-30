@@ -15,7 +15,9 @@
 
 The game-load comparison completed six one-minute software screens on one Windows PC. It included a moving pattern and live local video of offline team selection. The operator saw moving-edge blur in parts of the pattern. Software presentation counts cannot establish physical display clarity. This comparison excluded game audio and controller output.
 
-The new internal comparison keeps the receiver on Renderer 37 with reduced probes. Four local conditions add game audio and scripted controller return independently and then together. Input stays in monitor mode. The test records audio interruptions, input continuity, presentation timing and user observations in one local report. Synthetic timing runs have shown late arrivals and audio restarts. The new Windows build and integrated hardware results remain pending. No renderer has been promoted.
+The four-condition Windows comparison reproduced intermittent video stalls during team selection, including in the video-only run. The receiver decoded the video but missed presentation deadlines. The cause of the long presentation calls is still under investigation.
+
+The internal display study compares the existing reduced-probe Renderer 37, isolated Renderer 38 and experimental Renderer 39. Each receives identical feature settings for local video, game audio and scripted input with game output disabled. The study records software timings, Windows feedback and operator observations separately. No renderer has been promoted. Windows build and hardware validation for this study remain pending.
 
 CPU vs CPU observation has a separate test entry for recording transitions. Active physical controller endurance and private two-PC checks remain mandatory. Interrupted local sessions can retain partial timing records for investigation.
 
