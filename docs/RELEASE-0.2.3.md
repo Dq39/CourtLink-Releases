@@ -11,11 +11,11 @@
 | Guided session | CL23 R3, one host and one guest |
 | Approval | Windows, hardware and private network checks pending |
 
-## Receiver comparison under game load
+## Integrated gameplay stability and motion clarity
 
-An initial Windows comparison with synthetic video completed without missing software submissions on either configuration of Renderer 37 or experimental Renderer 38. That result covers a single receiver-only test with the game closed. The previously observed team-selection stalls remain unresolved.
+The game-load comparison completed six one-minute software screens on one Windows PC. It included a moving pattern and live local video of offline team selection. The operator saw moving-edge blur in parts of the pattern. Software presentation counts cannot establish physical display clarity. This comparison excluded game audio and controller output.
 
-The current internal study repeats the fixed feed while NBA 2K27 runs, then measures live window capture, hardware encoding, encrypted local video transport and presentation. It records game focus and separates late arrivals from post-decode misses. This study has no controller output, audio or certification credit. The new Windows build and its results are pending. Renderer 37 remains the live reference.
+The new internal comparison keeps the receiver on Renderer 37 with reduced probes. Four local conditions add game audio and scripted controller return independently and then together. Input stays in monitor mode. The test records audio interruptions, input continuity, presentation timing and user observations in one local report. Synthetic timing runs have shown late arrivals and audio restarts. The new Windows build and integrated hardware results remain pending. No renderer has been promoted.
 
 CPU vs CPU observation has a separate test entry for recording transitions. Active physical controller endurance and private two-PC checks remain mandatory. Interrupted local sessions can retain partial timing records for investigation.
 
