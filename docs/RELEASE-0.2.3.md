@@ -17,9 +17,11 @@ The game-load comparison completed six one-minute software screens on one Window
 
 The four-condition Windows comparison reproduced intermittent video stalls during team selection, including in the video-only run. The receiver decoded the video but missed presentation deadlines. The cause of the long presentation calls is still under investigation.
 
-The internal display study compares the existing reduced-probe Renderer 37, isolated Renderer 38 and experimental Renderer 39. Each receives identical feature settings for local video, game audio and scripted input with game output disabled. The study records software timings, Windows feedback and operator observations separately. No renderer has been promoted. Windows build and hardware validation for this study remain pending.
+All six local display rounds looked and sounded smooth to the operator. An independent review found that a presentation setting had disabled a latency check in two rounds. Four rounds met the strict timing requirements. Both Renderer 39 rounds exceeded the limit. The development source now applies the same latency rule to every display candidate.
 
-CPU vs CPU observation has a separate test entry for recording transitions. Active physical controller endurance and private two-PC checks remain mandatory. Interrupted local sessions can retain partial timing records for investigation.
+The next Windows check uses Renderer 37 Quiet for five minutes of offline CPU vs. CPU gameplay. It combines local video, continuous game sound and scripted traffic with controller output disabled. Reports cover each minute and the intervals around observed problems and transitions. This route earns no qualification credit. Renderer 38 remains available for comparison. Renderer 39 stays experimental.
+
+Two timed local simulations missed video deadlines. Windows compilation and the first sustained gameplay observation are pending. Physical controller endurance and private two-PC validation remain separate requirements.
 
 ## Changes under test
 

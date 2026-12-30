@@ -12,7 +12,7 @@
   "assets": [],
   "revision": "R3",
   "windowsFileVersion": "0.2.3.3",
-  "validation": "display-windows-build-and-hardware-pending",
+  "validation": "gameplay-windows-build-and-hardware-pending",
   "liveRenderer": 37,
   "baselineFps": 60,
   "higherRates": "lab-only",
@@ -22,5 +22,5 @@
   "track": "integrated",
   "labRenderer": 38,
   "displayCandidate": 39,
-  "study": "display"
+  "study": "gameplay"
 }
