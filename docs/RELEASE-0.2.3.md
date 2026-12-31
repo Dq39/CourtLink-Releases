@@ -19,9 +19,11 @@ The four-condition Windows comparison reproduced intermittent video stalls durin
 
 All six local display rounds looked and sounded smooth to the operator. An independent review found that a presentation setting had disabled a latency check in two rounds. Four rounds met the strict timing requirements. Both Renderer 39 rounds exceeded the limit. The development source now applies the same latency rule to every display candidate.
 
-The next Windows check uses Renderer 37 Quiet for five minutes of offline CPU vs. CPU gameplay. It combines local video, continuous game sound and scripted traffic with controller output disabled. Reports cover each minute and the intervals around observed problems and transitions. This route earns no qualification credit. Renderer 38 remains available for comparison. Renderer 39 stays experimental.
+Renderer 37 Quiet submitted every scheduled frame in the first five-minute offline CPU game on one Windows PC. This test included continuous game sound and scripted traffic with game controller output disabled. All five minutes met the software timing requirements. The tester saw occasional tearing, so visual quality remains under review.
 
-Two timed local simulations missed video deadlines. Windows compilation and the first sustained gameplay observation are pending. Physical controller endurance and private two-PC validation remain separate requirements.
+The next Windows check requests synchronized presentation on the receiver with the same queue limit and timing requirements. This experimental option needs Windows compilation and observation on the target displays. The earlier presentation mode remains available for comparison. Neither test grants controller or competitive qualification. Renderer 38 remains available as an alternative. Renderer 39 stays experimental.
+
+Two timed local simulations missed video deadlines. Physical controller endurance and private two-PC validation remain separate requirements.
 
 ## Changes under test
 
